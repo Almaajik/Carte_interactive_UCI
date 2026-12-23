@@ -1,20 +1,20 @@
 [
   {
-    "uid": "6l5bpr6dlc41jtqridmp95nmti@google.com",
-    "name": "Tour El Salvador (2.1)",
-    "uci_class": "2.1",
-    "start": "2026-01-17",
-    "end": "2026-01-22",
-    "location": "El Salvador",
-    "description": null
-  },
-  {
     "uid": "7r2dgd0k1jq33sb42r65o5s0it@google.com",
     "name": "Tour Down Under (2.WWT)",
     "uci_class": "2.WWT",
     "start": "2026-01-17",
     "end": "2026-01-20",
     "location": "Australia",
+    "description": null
+  },
+  {
+    "uid": "6l5bpr6dlc41jtqridmp95nmti@google.com",
+    "name": "Tour El Salvador (2.1)",
+    "uci_class": "2.1",
+    "start": "2026-01-17",
+    "end": "2026-01-22",
+    "location": "El Salvador",
     "description": null
   },
   {
@@ -144,15 +144,6 @@
     "description": null
   },
   {
-    "uid": "7tfbmpt1s26ubcc1frfo430mt8@google.com",
-    "name": "Trofeo Palma (1.1)",
-    "uci_class": "1.1",
-    "start": "2026-02-01",
-    "end": "2026-02-02",
-    "location": "Spain",
-    "description": null
-  },
-  {
     "uid": "3mk435ccq6h2s9jopt3nb9mbam@google.com",
     "name": "Pionera Race (1.1)",
     "uci_class": "1.1",
@@ -171,6 +162,15 @@
     "description": null
   },
   {
+    "uid": "7tfbmpt1s26ubcc1frfo430mt8@google.com",
+    "name": "Trofeo Palma (1.1)",
+    "uci_class": "1.1",
+    "start": "2026-02-01",
+    "end": "2026-02-02",
+    "location": "Spain",
+    "description": null
+  },
+  {
     "uid": "3m6foe1cgjsv14gn2tqc13ovti@google.com",
     "name": "Cadel Evans Great Ocean Road Race (1.UWT)",
     "uci_class": "1.UWT",
@@ -180,21 +180,21 @@
     "description": null
   },
   {
-    "uid": "13vmmtebdh1ggedfse9nv6umbf@google.com",
-    "name": "Volta Comunitat Valenciana (2.Pro)",
-    "uci_class": "2.Pro",
-    "start": "2026-02-04",
-    "end": "2026-02-09",
-    "location": "Spain",
-    "description": null
-  },
-  {
     "uid": "68rdg5vjl9t1s48f4pgm8mi5o2@google.com",
     "name": "Etoile de Bessèges (2.1)",
     "uci_class": "2.1",
     "start": "2026-02-04",
     "end": "2026-02-09",
     "location": "France",
+    "description": null
+  },
+  {
+    "uid": "13vmmtebdh1ggedfse9nv6umbf@google.com",
+    "name": "Volta Comunitat Valenciana (2.Pro)",
+    "uci_class": "2.Pro",
+    "start": "2026-02-04",
+    "end": "2026-02-09",
+    "location": "Spain",
     "description": null
   },
   {
@@ -225,15 +225,6 @@
     "description": null
   },
   {
-    "uid": "0000b8qp0na0m7qr69nafi8jcf@google.com",
-    "name": "Trofeo Oro in Euro (1.1)",
-    "uci_class": "1.1",
-    "start": "2026-02-08",
-    "end": "2026-02-09",
-    "location": "Italy",
-    "description": null
-  },
-  {
     "uid": "2n17hf4ver5uogmo6p3prvr4ug@google.com",
     "name": "Vuelta CV Feminas (1.Pro)",
     "uci_class": "1.Pro",
@@ -249,6 +240,15 @@
     "start": "2026-02-08",
     "end": "2026-02-09",
     "location": "Portugal",
+    "description": null
+  },
+  {
+    "uid": "0000b8qp0na0m7qr69nafi8jcf@google.com",
+    "name": "Trofeo Oro in Euro (1.1)",
+    "uci_class": "1.1",
+    "start": "2026-02-08",
+    "end": "2026-02-09",
+    "location": "Italy",
     "description": null
   },
   {
@@ -360,15 +360,6 @@
     "description": null
   },
   {
-    "uid": "4cspjb8rdik5m8lh16cfu7dfln@google.com",
-    "name": "Tour du Rwanda (2.1)",
-    "uci_class": "2.1",
-    "start": "2026-02-22",
-    "end": "2026-03-02",
-    "location": "Rwanda",
-    "description": null
-  },
-  {
     "uid": "2rffc47vudedqgfjdangoqltq0@google.com",
     "name": "Tour des Alpes-Maritimes (1.1)",
     "uci_class": "1.1",
@@ -378,21 +369,21 @@
     "description": null
   },
   {
+    "uid": "4cspjb8rdik5m8lh16cfu7dfln@google.com",
+    "name": "Tour du Rwanda (2.1)",
+    "uci_class": "2.1",
+    "start": "2026-02-22",
+    "end": "2026-03-02",
+    "location": "Rwanda",
+    "description": null
+  },
+  {
     "uid": "5s2ufoad5l1rh97bkm5taesco9@google.com",
     "name": "Giro di Sardegna (2.1)",
     "uci_class": "2.1",
     "start": "2026-02-25",
     "end": "2026-03-02",
     "location": "Italy",
-    "description": null
-  },
-  {
-    "uid": "7errjh3t4rk85e2a3j2nv8rdu1@google.com",
-    "name": "Visit South Aegean GP (1.1)",
-    "uci_class": "1.1",
-    "start": "2026-02-28",
-    "end": "2026-03-01",
-    "location": "Greece",
     "description": null
   },
   {
@@ -423,21 +414,21 @@
     "description": null
   },
   {
-    "uid": "6gsv0h5vnqeg6midcg3jfcglfs@google.com",
-    "name": "Region On Dodecanese GP (1.1)",
+    "uid": "7errjh3t4rk85e2a3j2nv8rdu1@google.com",
+    "name": "Visit South Aegean GP (1.1)",
     "uci_class": "1.1",
-    "start": "2026-03-01",
-    "end": "2026-03-02",
+    "start": "2026-02-28",
+    "end": "2026-03-01",
     "location": "Greece",
     "description": null
   },
   {
-    "uid": "68anoeqoevffmes7cd3u0kanou@google.com",
-    "name": "Omloop Van Het Hageland (1.1)",
-    "uci_class": "1.1",
+    "uid": "2epl1ni08oh9nq4nhie65d483i@google.com",
+    "name": "Faun Drôme Classic (1.Pro)",
+    "uci_class": "1.Pro",
     "start": "2026-03-01",
     "end": "2026-03-02",
-    "location": "Belgium",
+    "location": "France",
     "description": null
   },
   {
@@ -450,12 +441,21 @@
     "description": null
   },
   {
-    "uid": "2epl1ni08oh9nq4nhie65d483i@google.com",
-    "name": "Faun Drôme Classic (1.Pro)",
-    "uci_class": "1.Pro",
+    "uid": "68anoeqoevffmes7cd3u0kanou@google.com",
+    "name": "Omloop Van Het Hageland (1.1)",
+    "uci_class": "1.1",
     "start": "2026-03-01",
     "end": "2026-03-02",
-    "location": "France",
+    "location": "Belgium",
+    "description": null
+  },
+  {
+    "uid": "6gsv0h5vnqeg6midcg3jfcglfs@google.com",
+    "name": "Region On Dodecanese GP (1.1)",
+    "uci_class": "1.1",
+    "start": "2026-03-01",
+    "end": "2026-03-02",
+    "location": "Greece",
     "description": null
   },
   {
@@ -495,18 +495,18 @@
     "description": null
   },
   {
-    "uid": "7nvu658bpoq0n1tdddtqg6jmid@google.com",
-    "name": "Strade Bianche (1.WWT)",
-    "uci_class": "1.WWT",
+    "uid": "3j002q192dtdrvu0lv0crnud1m@google.com",
+    "name": "Strade Bianche (1.UWT)",
+    "uci_class": "1.UWT",
     "start": "2026-03-07",
     "end": "2026-03-08",
     "location": "Italy",
     "description": null
   },
   {
-    "uid": "3j002q192dtdrvu0lv0crnud1m@google.com",
-    "name": "Strade Bianche (1.UWT)",
-    "uci_class": "1.UWT",
+    "uid": "7nvu658bpoq0n1tdddtqg6jmid@google.com",
+    "name": "Strade Bianche (1.WWT)",
+    "uci_class": "1.WWT",
     "start": "2026-03-07",
     "end": "2026-03-08",
     "location": "Italy",
@@ -558,12 +558,12 @@
     "description": null
   },
   {
-    "uid": "5iqo9n49bj5330r7thgvpeam7l@google.com",
-    "name": "Milano-Torino (1.Pro)",
+    "uid": "39pfbc7ea1c2kkm8b3cspn3q9a@google.com",
+    "name": "Nokere Koerse (1.Pro)",
     "uci_class": "1.Pro",
     "start": "2026-03-18",
     "end": "2026-03-19",
-    "location": "Italy",
+    "location": "Belgium",
     "description": null
   },
   {
@@ -576,12 +576,12 @@
     "description": null
   },
   {
-    "uid": "39pfbc7ea1c2kkm8b3cspn3q9a@google.com",
-    "name": "Nokere Koerse (1.Pro)",
+    "uid": "5iqo9n49bj5330r7thgvpeam7l@google.com",
+    "name": "Milano-Torino (1.Pro)",
     "uci_class": "1.Pro",
     "start": "2026-03-18",
     "end": "2026-03-19",
-    "location": "Belgium",
+    "location": "Italy",
     "description": null
   },
   {
@@ -603,18 +603,18 @@
     "description": null
   },
   {
-    "uid": "0sr656gu7v7bs4krnqvnim89k5@google.com",
-    "name": "Milano-Sanremo Donne (1.WWT)",
-    "uci_class": "1.WWT",
+    "uid": "5sucpks22hne1ouj0st947j1j7@google.com",
+    "name": "Milano-Sanremo (1.UWT)",
+    "uci_class": "1.UWT",
     "start": "2026-03-21",
     "end": "2026-03-22",
     "location": "Italy",
     "description": null
   },
   {
-    "uid": "5sucpks22hne1ouj0st947j1j7@google.com",
-    "name": "Milano-Sanremo (1.UWT)",
-    "uci_class": "1.UWT",
+    "uid": "0sr656gu7v7bs4krnqvnim89k5@google.com",
+    "name": "Milano-Sanremo Donne (1.WWT)",
+    "uci_class": "1.WWT",
     "start": "2026-03-21",
     "end": "2026-03-22",
     "location": "Italy",
@@ -648,21 +648,21 @@
     "description": null
   },
   {
-    "uid": "62bc2tb71h8doen0kc1is1h20l@google.com",
-    "name": "Settimana Coppi e Bartali (2.1)",
-    "uci_class": "2.1",
-    "start": "2026-03-25",
-    "end": "2026-03-30",
-    "location": "Italy",
-    "description": null
-  },
-  {
     "uid": "3b7c7ancq13fcbnvo5vbu4qkrh@google.com",
     "name": "Ronde Van Brugge (1.UWT)",
     "uci_class": "1.UWT",
     "start": "2026-03-25",
     "end": "2026-03-26",
     "location": "Belgium",
+    "description": null
+  },
+  {
+    "uid": "62bc2tb71h8doen0kc1is1h20l@google.com",
+    "name": "Settimana Coppi e Bartali (2.1)",
+    "uci_class": "2.1",
+    "start": "2026-03-25",
+    "end": "2026-03-30",
+    "location": "Italy",
     "description": null
   },
   {
@@ -693,6 +693,15 @@
     "description": null
   },
   {
+    "uid": "49hcq0g70p0ockvq9k1l8skb4u@google.com",
+    "name": "La Roue Tourangelle (1.1)",
+    "uci_class": "1.1",
+    "start": "2026-03-29",
+    "end": "2026-03-30",
+    "location": "France",
+    "description": null
+  },
+  {
     "uid": "4l5l2eht88ascjtk10hmtma1u9@google.com",
     "name": "Gent-Wevelgem (1.UWT)",
     "uci_class": "1.UWT",
@@ -708,15 +717,6 @@
     "start": "2026-03-29",
     "end": "2026-03-30",
     "location": "Belgium",
-    "description": null
-  },
-  {
-    "uid": "49hcq0g70p0ockvq9k1l8skb4u@google.com",
-    "name": "La Roue Tourangelle (1.1)",
-    "uci_class": "1.1",
-    "start": "2026-03-29",
-    "end": "2026-03-30",
-    "location": "France",
     "description": null
   },
   {
@@ -801,21 +801,21 @@
     "description": null
   },
   {
-    "uid": "2643f762jb2o1fi7penefsg4el@google.com",
-    "name": "Ronde de Mouscron (1.1)",
-    "uci_class": "1.1",
-    "start": "2026-04-06",
-    "end": "2026-04-07",
-    "location": "Belgium",
-    "description": null
-  },
-  {
     "uid": "7r2r1beita2ab55kn8j91mf9q7@google.com",
     "name": "Itzulia Basque Country (2.UWT)",
     "uci_class": "2.UWT",
     "start": "2026-04-06",
     "end": "2026-04-12",
     "location": "Spain",
+    "description": null
+  },
+  {
+    "uid": "2643f762jb2o1fi7penefsg4el@google.com",
+    "name": "Ronde de Mouscron (1.1)",
+    "uci_class": "1.1",
+    "start": "2026-04-06",
+    "end": "2026-04-07",
+    "location": "Belgium",
     "description": null
   },
   {
@@ -855,18 +855,18 @@
     "description": null
   },
   {
-    "uid": "462siqhpjm82dcv55hlbu3mclm@google.com",
-    "name": "Paris-Roubaix (1.WWT)",
-    "uci_class": "1.WWT",
+    "uid": "2eu9b6q8qid8igltdd1jr7865g@google.com",
+    "name": "Paris-Roubaix (1.UWT)",
+    "uci_class": "1.UWT",
     "start": "2026-04-12",
     "end": "2026-04-13",
     "location": "France",
     "description": null
   },
   {
-    "uid": "2eu9b6q8qid8igltdd1jr7865g@google.com",
-    "name": "Paris-Roubaix (1.UWT)",
-    "uci_class": "1.UWT",
+    "uid": "462siqhpjm82dcv55hlbu3mclm@google.com",
+    "name": "Paris-Roubaix (1.WWT)",
+    "uci_class": "1.WWT",
     "start": "2026-04-12",
     "end": "2026-04-13",
     "location": "France",
@@ -936,15 +936,6 @@
     "description": null
   },
   {
-    "uid": "6fsqs043k9i7di1dlko8i3rso4@google.com",
-    "name": "GP Féminin de Chambéry (1.1)",
-    "uci_class": "1.1",
-    "start": "2026-04-19",
-    "end": "2026-04-20",
-    "location": "France",
-    "description": null
-  },
-  {
     "uid": "7alga9779vlaj7h7s6hovc121f@google.com",
     "name": "Amstel Gold Race (1.WWT)",
     "uci_class": "1.WWT",
@@ -960,6 +951,15 @@
     "start": "2026-04-19",
     "end": "2026-04-20",
     "location": "Netherlands",
+    "description": null
+  },
+  {
+    "uid": "6fsqs043k9i7di1dlko8i3rso4@google.com",
+    "name": "GP Féminin de Chambéry (1.1)",
+    "uci_class": "1.1",
+    "start": "2026-04-19",
+    "end": "2026-04-20",
+    "location": "France",
     "description": null
   },
   {
@@ -1008,21 +1008,12 @@
     "description": null
   },
   {
-    "uid": "7rnafp9a15sp834fhlv3m7h11b@google.com",
-    "name": "Liège-Bastogne-Liège (1.WWT)",
-    "uci_class": "1.WWT",
+    "uid": "15e7cqdeh1ufuhb2h94vhsls71@google.com",
+    "name": "GP della Liberazione Donne (1.1)",
+    "uci_class": "1.1",
     "start": "2026-04-26",
     "end": "2026-04-27",
-    "location": "Belgium",
-    "description": null
-  },
-  {
-    "uid": "7aj5tmlvpdbbhp5a2mbs9qas97@google.com",
-    "name": "Liège-Bastogne-Liège (1.UWT)",
-    "uci_class": "1.UWT",
-    "start": "2026-04-26",
-    "end": "2026-04-27",
-    "location": "Belgium",
+    "location": "Italy",
     "description": null
   },
   {
@@ -1035,12 +1026,21 @@
     "description": null
   },
   {
-    "uid": "15e7cqdeh1ufuhb2h94vhsls71@google.com",
-    "name": "GP della Liberazione Donne (1.1)",
-    "uci_class": "1.1",
+    "uid": "7aj5tmlvpdbbhp5a2mbs9qas97@google.com",
+    "name": "Liège-Bastogne-Liège (1.UWT)",
+    "uci_class": "1.UWT",
     "start": "2026-04-26",
     "end": "2026-04-27",
-    "location": "Italy",
+    "location": "Belgium",
+    "description": null
+  },
+  {
+    "uid": "7rnafp9a15sp834fhlv3m7h11b@google.com",
+    "name": "Liège-Bastogne-Liège (1.WWT)",
+    "uci_class": "1.WWT",
+    "start": "2026-04-26",
+    "end": "2026-04-27",
+    "location": "Belgium",
     "description": null
   },
   {
@@ -1050,6 +1050,15 @@
     "start": "2026-04-28",
     "end": "2026-05-04",
     "location": "Switzerland",
+    "description": null
+  },
+  {
+    "uid": "2qe52ahsjmut8g6s0l5bh73nsc@google.com",
+    "name": "GP Anicolor (2.1)",
+    "uci_class": "2.1",
+    "start": "2026-05-01",
+    "end": "2026-05-04",
+    "location": "Portugal",
     "description": null
   },
   {
@@ -1071,15 +1080,6 @@
     "description": null
   },
   {
-    "uid": "2qe52ahsjmut8g6s0l5bh73nsc@google.com",
-    "name": "GP Anicolor (2.1)",
-    "uci_class": "2.1",
-    "start": "2026-05-01",
-    "end": "2026-05-04",
-    "location": "Portugal",
-    "description": null
-  },
-  {
     "uid": "4rhf67i0o919j17hub7t6vsu16@google.com",
     "name": "Festival Elsy Jacobs (1.1)",
     "uci_class": "1.1",
@@ -1095,6 +1095,15 @@
     "start": "2026-05-03",
     "end": "2026-05-04",
     "location": "Italy",
+    "description": null
+  },
+  {
+    "uid": "76sivp0l8nbhv8rijm59on2cop@google.com",
+    "name": "Festival Elsy Jacobs (1.1)",
+    "uci_class": "1.1",
+    "start": "2026-05-03",
+    "end": "2026-05-04",
+    "location": "Luxembourg",
     "description": null
   },
   {
@@ -1116,15 +1125,6 @@
     "description": null
   },
   {
-    "uid": "76sivp0l8nbhv8rijm59on2cop@google.com",
-    "name": "Festival Elsy Jacobs (1.1)",
-    "uci_class": "1.1",
-    "start": "2026-05-03",
-    "end": "2026-05-04",
-    "location": "Luxembourg",
-    "description": null
-  },
-  {
     "uid": "47p4to7ag1bnipmqa1s72jdvah@google.com",
     "name": "Tour of Hellas (2.1)",
     "uci_class": "2.1",
@@ -1134,21 +1134,21 @@
     "description": null
   },
   {
-    "uid": "2bho1c9gkpl0f3v9ahv1ga54mi@google.com",
-    "name": "Giro d'Italia (2.UWT)",
-    "uci_class": "2.UWT",
-    "start": "2026-05-08",
-    "end": "2026-06-01",
-    "location": "Italy",
-    "description": null
-  },
-  {
     "uid": "4n76pevet5mf49qacufmskhhuo@google.com",
     "name": "La Classique Morbihan (1.1)",
     "uci_class": "1.1",
     "start": "2026-05-08",
     "end": "2026-05-09",
     "location": "France",
+    "description": null
+  },
+  {
+    "uid": "2bho1c9gkpl0f3v9ahv1ga54mi@google.com",
+    "name": "Giro d'Italia (2.UWT)",
+    "uci_class": "2.UWT",
+    "start": "2026-05-08",
+    "end": "2026-06-01",
+    "location": "Italy",
     "description": null
   },
   {
@@ -1170,12 +1170,12 @@
     "description": null
   },
   {
-    "uid": "3q9d914fbfqhq1g1uuriqh8p5g@google.com",
-    "name": "Tro-Bro Léon (1.Pro)",
-    "uci_class": "1.Pro",
+    "uid": "0bcacfiginqeha8peoa2thtf7j@google.com",
+    "name": "Trofee Maarten Wynants (1.1)",
+    "uci_class": "1.1",
     "start": "2026-05-10",
     "end": "2026-05-11",
-    "location": "France",
+    "location": "Belgium",
     "description": null
   },
   {
@@ -1188,12 +1188,12 @@
     "description": null
   },
   {
-    "uid": "0bcacfiginqeha8peoa2thtf7j@google.com",
-    "name": "Trofee Maarten Wynants (1.1)",
-    "uci_class": "1.1",
+    "uid": "3q9d914fbfqhq1g1uuriqh8p5g@google.com",
+    "name": "Tro-Bro Léon (1.Pro)",
+    "uci_class": "1.Pro",
     "start": "2026-05-10",
     "end": "2026-05-11",
-    "location": "Belgium",
+    "location": "France",
     "description": null
   },
   {
@@ -1206,21 +1206,21 @@
     "description": null
   },
   {
-    "uid": "1r0vur3p4uteq8a26mgte40uhm@google.com",
-    "name": "Tour de Hongrie (2.Pro)",
-    "uci_class": "2.Pro",
-    "start": "2026-05-13",
-    "end": "2026-05-18",
-    "location": "Hungary",
-    "description": null
-  },
-  {
     "uid": "5prsap17q2mk1vbs5k4t3pljga@google.com",
     "name": "Flèche du Sud (2.1)",
     "uci_class": "2.1",
     "start": "2026-05-13",
     "end": "2026-05-18",
     "location": "Luxembourg",
+    "description": null
+  },
+  {
+    "uid": "1r0vur3p4uteq8a26mgte40uhm@google.com",
+    "name": "Tour de Hongrie (2.Pro)",
+    "uci_class": "2.Pro",
+    "start": "2026-05-13",
+    "end": "2026-05-18",
+    "location": "Hungary",
     "description": null
   },
   {
@@ -1242,6 +1242,15 @@
     "description": null
   },
   {
+    "uid": "5sul4josngcltr1ib0jn2522lq@google.com",
+    "name": "Tour du Finistère (1.1)",
+    "uci_class": "1.1",
+    "start": "2026-05-16",
+    "end": "2026-05-17",
+    "location": "France",
+    "description": null
+  },
+  {
     "uid": "0to4k72e59b9ivap7377jfs3io@google.com",
     "name": "Omloop Der Kempen Ladies (1.1)",
     "uci_class": "1.1",
@@ -1251,11 +1260,11 @@
     "description": null
   },
   {
-    "uid": "5sul4josngcltr1ib0jn2522lq@google.com",
-    "name": "Tour du Finistère (1.1)",
+    "uid": "218mv9v06njrgh6jp4h2611pa2@google.com",
+    "name": "Boucles de l'Aulne (1.1)",
     "uci_class": "1.1",
-    "start": "2026-05-16",
-    "end": "2026-05-17",
+    "start": "2026-05-17",
+    "end": "2026-05-18",
     "location": "France",
     "description": null
   },
@@ -1266,15 +1275,6 @@
     "start": "2026-05-17",
     "end": "2026-05-18",
     "location": "Germany",
-    "description": null
-  },
-  {
-    "uid": "218mv9v06njrgh6jp4h2611pa2@google.com",
-    "name": "Boucles de l'Aulne (1.1)",
-    "uci_class": "1.1",
-    "start": "2026-05-17",
-    "end": "2026-05-18",
-    "location": "France",
     "description": null
   },
   {
@@ -1296,21 +1296,21 @@
     "description": null
   },
   {
-    "uid": "1qt0cktuteahfecgh9l1sgu97r@google.com",
-    "name": "4 Jours de Dunkerque (2.Pro)",
-    "uci_class": "2.Pro",
-    "start": "2026-05-20",
-    "end": "2026-05-25",
-    "location": "France",
-    "description": null
-  },
-  {
     "uid": "122go8p15c5lap8oin3kk70nj6@google.com",
     "name": "GP Beiras e Serra da Estrela (2.1)",
     "uci_class": "2.1",
     "start": "2026-05-20",
     "end": "2026-05-25",
     "location": "Portugal",
+    "description": null
+  },
+  {
+    "uid": "1qt0cktuteahfecgh9l1sgu97r@google.com",
+    "name": "4 Jours de Dunkerque (2.Pro)",
+    "uci_class": "2.Pro",
+    "start": "2026-05-20",
+    "end": "2026-05-25",
+    "location": "France",
     "description": null
   },
   {
@@ -1341,15 +1341,6 @@
     "description": null
   },
   {
-    "uid": "19pno97s5m3un5kiingavjcuru@google.com",
-    "name": "Antwerp Port Epic Ladies (1.Pro)",
-    "uci_class": "1.Pro",
-    "start": "2026-05-24",
-    "end": "2026-05-25",
-    "location": "Belgium",
-    "description": null
-  },
-  {
     "uid": "7fs0eir960u1gqdtdjd6ic4235@google.com",
     "name": "GP Criquelion (1.1)",
     "uci_class": "1.1",
@@ -1359,8 +1350,17 @@
     "description": null
   },
   {
-    "uid": "6aoh7lg2ohfgroodens5o3ujq0@google.com",
-    "name": "Antwerp Port Epic - Sels Trophy (1.1)",
+    "uid": "19pno97s5m3un5kiingavjcuru@google.com",
+    "name": "Antwerp Port Epic Ladies (1.Pro)",
+    "uci_class": "1.Pro",
+    "start": "2026-05-24",
+    "end": "2026-05-25",
+    "location": "Belgium",
+    "description": null
+  },
+  {
+    "uid": "52aaq7g1sigq7o6e89p5lig5vg@google.com",
+    "name": "GP Mazda (1.1)",
     "uci_class": "1.1",
     "start": "2026-05-25",
     "end": "2026-05-26",
@@ -1368,8 +1368,8 @@
     "description": null
   },
   {
-    "uid": "52aaq7g1sigq7o6e89p5lig5vg@google.com",
-    "name": "GP Mazda (1.1)",
+    "uid": "6aoh7lg2ohfgroodens5o3ujq0@google.com",
+    "name": "Antwerp Port Epic - Sels Trophy (1.1)",
     "uci_class": "1.1",
     "start": "2026-05-25",
     "end": "2026-05-26",
@@ -1449,24 +1449,6 @@
     "description": null
   },
   {
-    "uid": "7osp0ab5pbng1u6ad9gecl6tku@google.com",
-    "name": "Tour Auvergne-Rhône-Alpes (2.UWT)",
-    "uci_class": "2.UWT",
-    "start": "2026-06-07",
-    "end": "2026-06-15",
-    "location": "France",
-    "description": null
-  },
-  {
-    "uid": "7quhji4gfoju20pjemd435ne8f@google.com",
-    "name": "Brussels Cycling Classic (1.Pro)",
-    "uci_class": "1.Pro",
-    "start": "2026-06-07",
-    "end": "2026-06-08",
-    "location": "Belgium",
-    "description": null
-  },
-  {
     "uid": "0hbjmdlafld3n2leh301mmovud@google.com",
     "name": "Alpes Grésivaudan Classic (1.1)",
     "uci_class": "1.1",
@@ -1476,9 +1458,27 @@
     "description": null
   },
   {
+    "uid": "7osp0ab5pbng1u6ad9gecl6tku@google.com",
+    "name": "Tour Auvergne-Rhône-Alpes (2.UWT)",
+    "uci_class": "2.UWT",
+    "start": "2026-06-07",
+    "end": "2026-06-15",
+    "location": "France",
+    "description": null
+  },
+  {
     "uid": "0d7a63r8o0433erpe8vo3nn5t6@google.com",
     "name": "Dwars Door De Westhoek (1.1)",
     "uci_class": "1.1",
+    "start": "2026-06-07",
+    "end": "2026-06-08",
+    "location": "Belgium",
+    "description": null
+  },
+  {
+    "uid": "7quhji4gfoju20pjemd435ne8f@google.com",
+    "name": "Brussels Cycling Classic (1.Pro)",
+    "uci_class": "1.Pro",
     "start": "2026-06-07",
     "end": "2026-06-08",
     "location": "Belgium",
@@ -1503,12 +1503,12 @@
     "description": null
   },
   {
-    "uid": "6imsicm9b6ctkptdofijpql73g@google.com",
-    "name": "Copenhagen Sprint (1.WWT)",
-    "uci_class": "1.WWT",
+    "uid": "0rp6r2l7v9q92f2t486uf3uavi@google.com",
+    "name": "Dwars Door Het Hageland (1.1)",
+    "uci_class": "1.1",
     "start": "2026-06-13",
     "end": "2026-06-14",
-    "location": "Denmark",
+    "location": "Belgium",
     "description": null
   },
   {
@@ -1521,12 +1521,12 @@
     "description": null
   },
   {
-    "uid": "0rp6r2l7v9q92f2t486uf3uavi@google.com",
-    "name": "Dwars Door Het Hageland (1.1)",
-    "uci_class": "1.1",
+    "uid": "6imsicm9b6ctkptdofijpql73g@google.com",
+    "name": "Copenhagen Sprint (1.WWT)",
+    "uci_class": "1.WWT",
     "start": "2026-06-13",
     "end": "2026-06-14",
-    "location": "Belgium",
+    "location": "Denmark",
     "description": null
   },
   {
@@ -1536,15 +1536,6 @@
     "start": "2026-06-14",
     "end": "2026-06-15",
     "location": "Denmark",
-    "description": null
-  },
-  {
-    "uid": "0gl7m3hlfa8rk6g81gqgfukhhc@google.com",
-    "name": "GP Gippingen (1.1)",
-    "uci_class": "1.1",
-    "start": "2026-06-14",
-    "end": "2026-06-15",
-    "location": "Trier Arena, Fort-Worth-Platz 1, 54292 Trier, Germany",
     "description": null
   },
   {
@@ -1566,12 +1557,21 @@
     "description": null
   },
   {
-    "uid": "4mlb7s8jbchkf3knomgb6s77ro@google.com",
-    "name": "Tour de Suisse (2.UWT)",
-    "uci_class": "2.UWT",
+    "uid": "0gl7m3hlfa8rk6g81gqgfukhhc@google.com",
+    "name": "GP Gippingen (1.1)",
+    "uci_class": "1.1",
+    "start": "2026-06-14",
+    "end": "2026-06-15",
+    "location": "Trier Arena, Fort-Worth-Platz 1, 54292 Trier, Germany",
+    "description": null
+  },
+  {
+    "uid": "7l491vupbscsk93p2t3ih50lka@google.com",
+    "name": "Tour of Slovenia (2.Pro)",
+    "uci_class": "2.Pro",
     "start": "2026-06-17",
     "end": "2026-06-22",
-    "location": "Switzerland",
+    "location": "Slovenia",
     "description": null
   },
   {
@@ -1584,12 +1584,12 @@
     "description": null
   },
   {
-    "uid": "7l491vupbscsk93p2t3ih50lka@google.com",
-    "name": "Tour of Slovenia (2.Pro)",
-    "uci_class": "2.Pro",
+    "uid": "4mlb7s8jbchkf3knomgb6s77ro@google.com",
+    "name": "Tour de Suisse (2.UWT)",
+    "uci_class": "2.UWT",
     "start": "2026-06-17",
     "end": "2026-06-22",
-    "location": "Slovenia",
+    "location": "Switzerland",
     "description": null
   },
   {
@@ -1638,15 +1638,6 @@
     "description": null
   },
   {
-    "uid": "02pckt4p9op2sutfvb771g5dum@google.com",
-    "name": "Sibiu Tour (2.1)",
-    "uci_class": "2.1",
-    "start": "2026-07-04",
-    "end": "2026-07-08",
-    "location": "Romania",
-    "description": null
-  },
-  {
     "uid": "1b74o06f1ov8d1arve3v5mc2sg@google.com",
     "name": "Tour de France (2.UWT)",
     "uci_class": "2.UWT",
@@ -1656,12 +1647,12 @@
     "description": null
   },
   {
-    "uid": "38n64k70hm2il5lhn9ei944m89@google.com",
-    "name": "Argenta Classic - Deurne (1.1)",
-    "uci_class": "1.1",
-    "start": "2026-07-05",
-    "end": "2026-07-06",
-    "location": "Belgium",
+    "uid": "02pckt4p9op2sutfvb771g5dum@google.com",
+    "name": "Sibiu Tour (2.1)",
+    "uci_class": "2.1",
+    "start": "2026-07-04",
+    "end": "2026-07-08",
+    "location": "Romania",
     "description": null
   },
   {
@@ -1671,6 +1662,15 @@
     "start": "2026-07-05",
     "end": "2026-07-13",
     "location": "China",
+    "description": null
+  },
+  {
+    "uid": "38n64k70hm2il5lhn9ei944m89@google.com",
+    "name": "Argenta Classic - Deurne (1.1)",
+    "uci_class": "1.1",
+    "start": "2026-07-05",
+    "end": "2026-07-06",
+    "location": "Belgium",
     "description": null
   },
   {
@@ -1764,21 +1764,21 @@
     "description": null
   },
   {
-    "uid": "1g19cpmitdfkm7dgoqqebkhf8n@google.com",
-    "name": "Circuito de Getxo (1.1)",
-    "uci_class": "1.1",
-    "start": "2026-08-02",
-    "end": "2026-08-03",
-    "location": "Spain",
-    "description": null
-  },
-  {
     "uid": "6udlkt17gimghjopn3qm82kisr@google.com",
     "name": "China Xizang Trans-Himalaya (2.1)",
     "uci_class": "2.1",
     "start": "2026-08-02",
     "end": "2026-08-07",
     "location": "China",
+    "description": null
+  },
+  {
+    "uid": "1g19cpmitdfkm7dgoqqebkhf8n@google.com",
+    "name": "Circuito de Getxo (1.1)",
+    "uci_class": "1.1",
+    "start": "2026-08-02",
+    "end": "2026-08-03",
+    "location": "Spain",
     "description": null
   },
   {
@@ -1809,21 +1809,21 @@
     "description": null
   },
   {
-    "uid": "7uppanv87ierfo9fdv7fd9vtms@google.com",
-    "name": "Arctic Race of Norway (2.Pro)",
-    "uci_class": "2.Pro",
-    "start": "2026-08-13",
-    "end": "2026-08-17",
-    "location": "Norway",
-    "description": null
-  },
-  {
     "uid": "65vilb84e750kqd0uo7c63ktb8@google.com",
     "name": "Czech Tour (2.Pro)",
     "uci_class": "2.Pro",
     "start": "2026-08-13",
     "end": "2026-08-17",
     "location": "Czechia",
+    "description": null
+  },
+  {
+    "uid": "7uppanv87ierfo9fdv7fd9vtms@google.com",
+    "name": "Arctic Race of Norway (2.Pro)",
+    "uci_class": "2.Pro",
+    "start": "2026-08-13",
+    "end": "2026-08-17",
+    "location": "Norway",
     "description": null
   },
   {
@@ -1890,21 +1890,21 @@
     "description": null
   },
   {
-    "uid": "59tb4tbohnfedn274o6jnablcc@google.com",
-    "name": "Renewi Tour (2.UWT)",
-    "uci_class": "2.UWT",
-    "start": "2026-08-19",
-    "end": "2026-08-24",
-    "location": "Belgium",
-    "description": null
-  },
-  {
     "uid": "5t62a19bt8n05bvko4me1j1qnp@google.com",
     "name": "Tour of Britain Women (2.WWT)",
     "uci_class": "2.WWT",
     "start": "2026-08-19",
     "end": "2026-08-24",
     "location": "United Kingdom",
+    "description": null
+  },
+  {
+    "uid": "59tb4tbohnfedn274o6jnablcc@google.com",
+    "name": "Renewi Tour (2.UWT)",
+    "uci_class": "2.UWT",
+    "start": "2026-08-19",
+    "end": "2026-08-24",
+    "location": "Belgium",
     "description": null
   },
   {
@@ -1962,15 +1962,6 @@
     "description": null
   },
   {
-    "uid": "27mpunmvfqdid4fje73afacpdq@google.com",
-    "name": "Philadelphia Cycling Classic (1.1)",
-    "uci_class": "1.1",
-    "start": "2026-08-30",
-    "end": "2026-08-31",
-    "location": "United States",
-    "description": null
-  },
-  {
     "uid": "69ibp3uv7msdbdmabcd3v5dbpa@google.com",
     "name": "GP Kranj (1.1)",
     "uci_class": "1.1",
@@ -1986,6 +1977,15 @@
     "start": "2026-08-30",
     "end": "2026-08-31",
     "location": "France",
+    "description": null
+  },
+  {
+    "uid": "27mpunmvfqdid4fje73afacpdq@google.com",
+    "name": "Philadelphia Cycling Classic (1.1)",
+    "uci_class": "1.1",
+    "start": "2026-08-30",
+    "end": "2026-08-31",
+    "location": "United States",
     "description": null
   },
   {
@@ -2007,15 +2007,6 @@
     "description": null
   },
   {
-    "uid": "16rclftgrl5odr7geb2i4mk9r4@google.com",
-    "name": "Tour of Britain Men (2.Pro)",
-    "uci_class": "2.Pro",
-    "start": "2026-09-02",
-    "end": "2026-09-07",
-    "location": "United Kingdom",
-    "description": null
-  },
-  {
     "uid": "6nqu6emhkma0ppqpqg5epc8r3s@google.com",
     "name": "ZLM Tour (2.1)",
     "uci_class": "2.1",
@@ -2025,18 +2016,27 @@
     "description": null
   },
   {
-    "uid": "67132q5kghqa9cvgh7qih1af8t@google.com",
-    "name": "Classic Lorient Agglomération (1.WWT)",
-    "uci_class": "1.WWT",
-    "start": "2026-09-05",
-    "end": "2026-09-06",
-    "location": "France",
+    "uid": "16rclftgrl5odr7geb2i4mk9r4@google.com",
+    "name": "Tour of Britain Men (2.Pro)",
+    "uci_class": "2.Pro",
+    "start": "2026-09-02",
+    "end": "2026-09-07",
+    "location": "United Kingdom",
     "description": null
   },
   {
     "uid": "31e6t0mcte5aiojbbhdbevo7ut@google.com",
     "name": "Tout Commence En Finistère Ladies Classic (1.1)",
     "uci_class": "1.1",
+    "start": "2026-09-05",
+    "end": "2026-09-06",
+    "location": "France",
+    "description": null
+  },
+  {
+    "uid": "67132q5kghqa9cvgh7qih1af8t@google.com",
+    "name": "Classic Lorient Agglomération (1.WWT)",
+    "uci_class": "1.WWT",
     "start": "2026-09-05",
     "end": "2026-09-06",
     "location": "France",
@@ -2106,12 +2106,12 @@
     "description": null
   },
   {
-    "uid": "26ikcj27laf8r4udolojvd414g@google.com",
-    "name": "Tour of Taihu Lake (2.1)",
-    "uci_class": "2.1",
+    "uid": "77kem9bphiir2lr0hvr2g5ckk3@google.com",
+    "name": "Memorial Marco Pantani (1.1)",
+    "uci_class": "1.1",
     "start": "2026-09-12",
-    "end": "2026-09-17",
-    "location": "China",
+    "end": "2026-09-13",
+    "location": "Italy",
     "description": null
   },
   {
@@ -2124,30 +2124,12 @@
     "description": null
   },
   {
-    "uid": "77kem9bphiir2lr0hvr2g5ckk3@google.com",
-    "name": "Memorial Marco Pantani (1.1)",
-    "uci_class": "1.1",
+    "uid": "26ikcj27laf8r4udolojvd414g@google.com",
+    "name": "Tour of Taihu Lake (2.1)",
+    "uci_class": "2.1",
     "start": "2026-09-12",
-    "end": "2026-09-13",
-    "location": "Italy",
-    "description": null
-  },
-  {
-    "uid": "0i1ov2tsf0cop2rqj3dalhevkn@google.com",
-    "name": "La Choralis Fourmies Féminine (1.Pro)",
-    "uci_class": "1.Pro",
-    "start": "2026-09-13",
-    "end": "2026-09-14",
-    "location": "France",
-    "description": null
-  },
-  {
-    "uid": "0sj2al5njbpjkkl3sied9mgb85@google.com",
-    "name": "GP de Fourmies - La Voix du Nord (1.Pro)",
-    "uci_class": "1.Pro",
-    "start": "2026-09-13",
-    "end": "2026-09-14",
-    "location": "France",
+    "end": "2026-09-17",
+    "location": "China",
     "description": null
   },
   {
@@ -2160,15 +2142,6 @@
     "description": null
   },
   {
-    "uid": "4trdu97e26t31c1fdk4cgg653i@google.com",
-    "name": "GP de Montréal (1.UWT)",
-    "uci_class": "1.UWT",
-    "start": "2026-09-13",
-    "end": "2026-09-14",
-    "location": "Canada",
-    "description": null
-  },
-  {
     "uid": "0bu91giv728uqhnkora1q4kmb7@google.com",
     "name": "Women's Cycling GP Stuttgart (1.Pro)",
     "uci_class": "1.Pro",
@@ -2178,30 +2151,39 @@
     "description": null
   },
   {
+    "uid": "0sj2al5njbpjkkl3sied9mgb85@google.com",
+    "name": "GP de Fourmies - La Voix du Nord (1.Pro)",
+    "uci_class": "1.Pro",
+    "start": "2026-09-13",
+    "end": "2026-09-14",
+    "location": "France",
+    "description": null
+  },
+  {
+    "uid": "0i1ov2tsf0cop2rqj3dalhevkn@google.com",
+    "name": "La Choralis Fourmies Féminine (1.Pro)",
+    "uci_class": "1.Pro",
+    "start": "2026-09-13",
+    "end": "2026-09-14",
+    "location": "France",
+    "description": null
+  },
+  {
+    "uid": "4trdu97e26t31c1fdk4cgg653i@google.com",
+    "name": "GP de Montréal (1.UWT)",
+    "uci_class": "1.UWT",
+    "start": "2026-09-13",
+    "end": "2026-09-14",
+    "location": "Canada",
+    "description": null
+  },
+  {
     "uid": "0cpodgjatah3g854669652r6ej@google.com",
     "name": "Il Giro d'Abruzzo (2.1)",
     "uci_class": "2.1",
     "start": "2026-09-15",
     "end": "2026-09-19",
     "location": "Italy",
-    "description": null
-  },
-  {
-    "uid": "4vibsf73d3kl2jfvjlb7vl61pv@google.com",
-    "name": "GP de Wallonie Dames (1.1)",
-    "uci_class": "1.1",
-    "start": "2026-09-16",
-    "end": "2026-09-17",
-    "location": "Belgium",
-    "description": null
-  },
-  {
-    "uid": "527o9sn5mdmicq0bg6c2hen8fm@google.com",
-    "name": "Chrono Féminin du Gatineau (1.1)",
-    "uci_class": "1.1",
-    "start": "2026-09-16",
-    "end": "2026-09-17",
-    "location": "Canada",
     "description": null
   },
   {
@@ -2223,12 +2205,30 @@
     "description": null
   },
   {
+    "uid": "4vibsf73d3kl2jfvjlb7vl61pv@google.com",
+    "name": "GP de Wallonie Dames (1.1)",
+    "uci_class": "1.1",
+    "start": "2026-09-16",
+    "end": "2026-09-17",
+    "location": "Belgium",
+    "description": null
+  },
+  {
     "uid": "00iskrbkkgu4eiss3aat0aptfj@google.com",
     "name": "GP de Wallonie (1.Pro)",
     "uci_class": "1.Pro",
     "start": "2026-09-16",
     "end": "2026-09-17",
     "location": "Belgium",
+    "description": null
+  },
+  {
+    "uid": "527o9sn5mdmicq0bg6c2hen8fm@google.com",
+    "name": "Chrono Féminin du Gatineau (1.1)",
+    "uci_class": "1.1",
+    "start": "2026-09-16",
+    "end": "2026-09-17",
+    "location": "Canada",
     "description": null
   },
   {
@@ -2241,21 +2241,21 @@
     "description": null
   },
   {
-    "uid": "70m2du4eggoupekbh94uqqjahe@google.com",
-    "name": "Kampioenscap Van Vlaanderen (1.1)",
-    "uci_class": "1.1",
-    "start": "2026-09-18",
-    "end": "2026-09-19",
-    "location": "Belgium",
-    "description": null
-  },
-  {
     "uid": "3q8fh3db39otcvsvkovak2u269@google.com",
     "name": "Tour of Huangshan (2.1)",
     "uci_class": "2.1",
     "start": "2026-09-18",
     "end": "2026-09-21",
     "location": "China",
+    "description": null
+  },
+  {
+    "uid": "70m2du4eggoupekbh94uqqjahe@google.com",
+    "name": "Kampioenscap Van Vlaanderen (1.1)",
+    "uci_class": "1.1",
+    "start": "2026-09-18",
+    "end": "2026-09-19",
+    "location": "Belgium",
     "description": null
   },
   {
@@ -2286,6 +2286,15 @@
     "description": null
   },
   {
+    "uid": "7q2bh1otge8hsi4ksrmgoutn8h@google.com",
+    "name": "World Championships: Women's TT",
+    "uci_class": null,
+    "start": "2026-09-20",
+    "end": "2026-09-21",
+    "location": "Canada",
+    "description": null
+  },
+  {
     "uid": "55unbc672i45g5p7b2gonntu07@google.com",
     "name": "Giro della Romagna (1.1)",
     "uci_class": "1.1",
@@ -2297,15 +2306,6 @@
   {
     "uid": "4le90gv1kjuqkac34i7a06opk4@google.com",
     "name": "World Championships: Men's TT",
-    "uci_class": null,
-    "start": "2026-09-20",
-    "end": "2026-09-21",
-    "location": "Canada",
-    "description": null
-  },
-  {
-    "uid": "7q2bh1otge8hsi4ksrmgoutn8h@google.com",
-    "name": "World Championships: Women's TT",
     "uci_class": null,
     "start": "2026-09-20",
     "end": "2026-09-21",
@@ -2367,12 +2367,12 @@
     "description": null
   },
   {
-    "uid": "3meehm1ld713fnubilah1lcife@google.com",
-    "name": "Giro dell'Emilia Donne (1.Pro)",
+    "uid": "3gla7nv0r9esun1oo32hddr1hk@google.com",
+    "name": "Sparkassen Münsterland Giro (1.Pro)",
     "uci_class": "1.Pro",
     "start": "2026-10-03",
     "end": "2026-10-04",
-    "location": "Italy",
+    "location": "Germany",
     "description": null
   },
   {
@@ -2394,21 +2394,12 @@
     "description": null
   },
   {
-    "uid": "3gla7nv0r9esun1oo32hddr1hk@google.com",
-    "name": "Sparkassen Münsterland Giro (1.Pro)",
+    "uid": "3meehm1ld713fnubilah1lcife@google.com",
+    "name": "Giro dell'Emilia Donne (1.Pro)",
     "uci_class": "1.Pro",
     "start": "2026-10-03",
     "end": "2026-10-04",
-    "location": "Germany",
-    "description": null
-  },
-  {
-    "uid": "4q3t253p0dn17tq96ncfq0aadq@google.com",
-    "name": "Tour de Vendée (1.1)",
-    "uci_class": "1.1",
-    "start": "2026-10-04",
-    "end": "2026-10-05",
-    "location": "France",
+    "location": "Italy",
     "description": null
   },
   {
@@ -2421,21 +2412,21 @@
     "description": null
   },
   {
+    "uid": "4q3t253p0dn17tq96ncfq0aadq@google.com",
+    "name": "Tour de Vendée (1.1)",
+    "uci_class": "1.1",
+    "start": "2026-10-04",
+    "end": "2026-10-05",
+    "location": "France",
+    "description": null
+  },
+  {
     "uid": "412s1ntb2p6q2fqhfrah7jg934@google.com",
     "name": "Coppa Bernocchi (1.Pro)",
     "uci_class": "1.Pro",
     "start": "2026-10-05",
     "end": "2026-10-06",
     "location": "Italy",
-    "description": null
-  },
-  {
-    "uid": "6ucusqeuaohggkvhjqfkuenh5u@google.com",
-    "name": "Tre Valle Varesine (1.Pro)",
-    "uci_class": "1.Pro",
-    "start": "2026-10-06",
-    "end": "2026-10-07",
-    "location": null,
     "description": null
   },
   {
@@ -2454,6 +2445,15 @@
     "start": "2026-10-06",
     "end": "2026-10-07",
     "location": "Belgium",
+    "description": null
+  },
+  {
+    "uid": "6ucusqeuaohggkvhjqfkuenh5u@google.com",
+    "name": "Tre Valle Varesine (1.Pro)",
+    "uci_class": "1.Pro",
+    "start": "2026-10-06",
+    "end": "2026-10-07",
+    "location": null,
     "description": null
   },
   {
@@ -2502,15 +2502,6 @@
     "description": null
   },
   {
-    "uid": "3a6jo01cfdan61m5bshc2ft3ic@google.com",
-    "name": "Paris-Tours (1.Pro)",
-    "uci_class": "1.Pro",
-    "start": "2026-10-11",
-    "end": "2026-10-12",
-    "location": "France",
-    "description": null
-  },
-  {
     "uid": "3u6c6md3rrqc3q4g9kll9ggpq3@google.com",
     "name": "Sun Hung Kai Hong Kong Cyclothon (1.1)",
     "uci_class": "1.1",
@@ -2520,12 +2511,12 @@
     "description": null
   },
   {
-    "uid": "4bijgjt5194di1asfqvq7i6cn7@google.com",
-    "name": "Eneco Tour (2.1)",
-    "uci_class": "2.1",
-    "start": "2026-10-13",
-    "end": "2026-10-19",
-    "location": "Netherlands",
+    "uid": "3a6jo01cfdan61m5bshc2ft3ic@google.com",
+    "name": "Paris-Tours (1.Pro)",
+    "uci_class": "1.Pro",
+    "start": "2026-10-11",
+    "end": "2026-10-12",
+    "location": "France",
     "description": null
   },
   {
@@ -2547,6 +2538,15 @@
     "description": null
   },
   {
+    "uid": "4bijgjt5194di1asfqvq7i6cn7@google.com",
+    "name": "Eneco Tour (2.1)",
+    "uci_class": "2.1",
+    "start": "2026-10-13",
+    "end": "2026-10-19",
+    "location": "Netherlands",
+    "description": null
+  },
+  {
     "uid": "19n0i6683l5q0kpuqmasvln2tb@google.com",
     "name": "Giro del Veneto (1.Pro)",
     "uci_class": "1.Pro",
@@ -2565,16 +2565,7 @@
     "description": null
   },
   {
-    "uid": "7va4ku80i1dol28kjpo7onpfo9@google.com",
-    "name": "Utsunomiya Japan Cup (1.Pro)",
-    "uci_class": "1.Pro",
-    "start": "2026-10-18",
-    "end": "2026-10-19",
-    "location": "Japan",
-    "description": null
-  },
-  {
-    "uid": "4qhs9nd8o7vua436rjv9keod0f@google.com",
+    "uid": "235pqamfl6s4gffb3kjootjft3@google.com",
     "name": "Chrono des Nations (1.1)",
     "uci_class": "1.1",
     "start": "2026-10-18",
@@ -2583,7 +2574,7 @@
     "description": null
   },
   {
-    "uid": "235pqamfl6s4gffb3kjootjft3@google.com",
+    "uid": "4qhs9nd8o7vua436rjv9keod0f@google.com",
     "name": "Chrono des Nations (1.1)",
     "uci_class": "1.1",
     "start": "2026-10-18",
@@ -2598,6 +2589,15 @@
     "start": "2026-10-18",
     "end": "2026-10-19",
     "location": "Italy",
+    "description": null
+  },
+  {
+    "uid": "7va4ku80i1dol28kjpo7onpfo9@google.com",
+    "name": "Utsunomiya Japan Cup (1.Pro)",
+    "uci_class": "1.Pro",
+    "start": "2026-10-18",
+    "end": "2026-10-19",
+    "location": "Japan",
     "description": null
   }
 ]
